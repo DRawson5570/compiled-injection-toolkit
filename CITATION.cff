@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: Rawson
+    given-names: Douglas
+title: "Compiled Injection — Gradient-Free Knowledge Transfer for Pretrained LLMs"
+version: 0.1.0
+date-released: 2026-05-18
+url: "https://github.com/DRawson5570/compiled-injection-toolkit"
+repository-code: "https://github.com/DRawson5570/compiled-injection-toolkit"
+abstract: "Compiled Injection enables gradient-free knowledge transfer into pretrained language models. By injecting normalized lm_head weight rows as per-step steering vectors at attention layer 14, capabilities such as algorithms (Dijkstra, tries, knapsack), libraries (Rich), and Python idioms (match/case, functools.partial) can be taught to a 0.5B model without any fine-tuning. Modules are trigger-gated, composable, and persist as 12KB .pt files."
+keywords:
+  - mechanistic interpretability
+  - activation engineering
+  - model editing
+  - knowledge injection
+  - gradient-free learning
+license: MIT
